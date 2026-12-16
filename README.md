@@ -48,7 +48,7 @@ Ask a question of a PDF and get a grounded answer. Chunks, embeddings, FAISS sea
 ## 🖼️ My Portfolio
 
 <p align="center">
-  <img src="page1.png" width="15000">
+  <img src="page1.png" width="2000">
 </p>
 
 ---
