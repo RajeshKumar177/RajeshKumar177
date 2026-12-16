@@ -11,7 +11,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 📍 Hyderabad, India | 📞 +91 95053 36723
-[GitHub](https://github.com/RajeshKumar177) • [LinkedIn](https://linkedin.com/in/your-linkedin) • your-email@gmail.com
+[GitHub](https://github.com/RajeshKumar177) • [LinkedIn](www.linkedin.com/in/rajesh-kumar-10b39839a) • rajeshrocy177@gmial.com
 
 </div>
 
@@ -45,13 +45,6 @@ Ask a question of a PDF and get a grounded answer. Chunks, embeddings, FAISS sea
 
 ---
 
-## 🖼️ My Portfolio
-
-<p align="center">
-  <img src="page1.png" width="2000">
-</p>
-
----
 
 ## 📫 Let's Talk
 Open to entry-level **Software Developer** and **Java Full Stack** roles.
