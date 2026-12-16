@@ -1,8 +1,19 @@
-# Hi, I'm Pilli Rajesh
-### Java Full Stack Developer
+# Pilli Rajesh
+### Developer & Data Analyst
 
-Click to see my Portfolio:
-[View My Portfolio PDF](github readme file.pdf)
+Hi, I'm Rajesh. I build Websites and Data Projects.
 
-Skills: Java | Python | SQL | JSP | Servlets | MySQL | LangChain | FAISS
-Projects: Online Book Store & RAG Document Q&A Assistant
+---
+
+## My Portfolio
+
+![Page 1](<img width="1920" height="1020" alt="Screenshot 2026-12-16 203835" src="https://github.com/user-attachments/assets/efae9691-7228-4c00-b7a9-452340084564" />
+)
+
+
+---
+
+## Contact Me
+- Email: your-email@gmail.com
+- LinkedIn: your-linkedin-link
+- GitHub: your-github-link
