@@ -7,7 +7,7 @@ Hi, I'm Rajesh. I build Websites and Data Projects.
 
 ## My Portfolio
 
-![Page 1](Screenshot 2026-12-16 205226.png)
+![Page 1](page1.png)
 
 
 
