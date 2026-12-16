@@ -1,62 +1,59 @@
+<div align="center">
+
 # Hi 👋, I'm Pilli Rajesh
 ### Java Full Stack Developer | Open to New Opportunities
 
 > Clean code, solid databases, and AI that stays grounded.
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 📍 Hyderabad, India | 📞 +91 95053 36723
-🔗 [GitHub](https://github.com/RajeshKumar177) | [LinkedIn](https://linkedin.com/in/your-linkedin) | 📧 your-email@gmail.com
+[GitHub](https://github.com/RajeshKumar177) • [LinkedIn](https://linkedin.com/in/your-linkedin) • your-email@gmail.com
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
-I'm a Java Full Stack Developer focused on building clean, scalable web apps and grounded AI tools. I love working with Java, Spring Boot, and databases, and turning real problems into working products.
+I'm a Java Full Stack Developer focused on building clean, scalable web apps and grounded AI tools.
 
 ## 🎓 Education
 **B.Sc - Mathematics, Statistics & Computer Science (MSCS)**
 Passed out: 2026 | CGPA: 7.84
 
 ## 🛠️ Skills
-
-**Backend:** Java | Spring Boot | Hibernate | Python | C++
-**Database:** MySQL
-**Web:** HTML5 | CSS3 | JavaScript
-**Tools:** VS Code | Eclipse | Git | GitHub | Maven | Apache Tomcat
+| Backend | Database | Web | Tools |
+| :--- | :--- | :--- | :--- |
+| Java, Spring Boot, Hibernate, Python, C++ | MySQL | HTML5, CSS3, JavaScript | VS Code, Eclipse, Git, GitHub, Maven, Tomcat |
 
 ---
 
 ## 📂 Featured Projects
 
 ### 01 - Online Book Store
-A full e-commerce app with two roles. Sellers and admins manage the catalogue. Customers search, add to cart and check out.
+Full e-commerce app with Seller/Admin and Customer modules, secured with session login. End-to-end CRUD, search, cart and checkout with 4-table MySQL schema.
 
-- Seller/Admin and Customer modules, secured with session login
-- End-to-end CRUD for books, keyword search, cart and checkout
-- Normalised 4-table MySQL schema using Hibernate, JPA and JDBC
-- **500+** Book records | **4** Normalised tables | **100%** End-to-end CRUD
+**500+** Book records | **4** Normalised tables | **100%** CRUD
 
 ### 02 - RAG Document Q&A Assistant
-Ask a question of a PDF and get a grounded answer. The pipeline splits documents into chunks, embeds them, retrieves the best passages and only then lets the model answer.
+Ask a question of a PDF and get a grounded answer. Chunks, embeddings, FAISS search, grounded answer.
 
-- Multi-page PDF ingestion with semantic chunking and vector embeddings
-- FAISS similarity search returns top-k passages in under a second
-- Grounded prompts, tested over 50+ queries to reduce hallucinations
-- **50+** Test queries checked | **<1s** Retrieval per query
+**50+** Test queries | **<1s** Retrieval
 
 ---
 
-## 🖼️ My Portfolio Design
+## 🖼️ My Portfolio
 
-![Page 1](page1.png)
-![Page 2](page2.png)
-![Page 3](page3.png)
+<p align="center">
+  <img src="page1.png" width="700">
+</p>
 
 ---
 
 ## 📫 Let's Talk
 Open to entry-level **Software Developer** and **Java Full Stack** roles.
 
-📧 Email: your-email@gmail.com
-💼 LinkedIn: your-linkedin-link
-
----
-⭐ If you like my work, star this repo!
+⭐ Star this repo if you like my work!
