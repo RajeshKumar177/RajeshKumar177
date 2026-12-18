@@ -74,7 +74,7 @@ public class PilliRajesh {
 **Java Full Stack Web Application**
 
 <div align="center">
-<a href="#readme"><img src="./Screenshot%202026-12-18%20112404.png" width="85%" alt="Online Book Store screenshot" /></a>
+<a href="#readme"><img src="./Screenshot%202026-12-18%20112404.png" width="100%" alt="Online Book Store screenshot" /></a>
 </div>
 
 Role-based e-commerce app with separate **Seller/Admin** and **Customer** modules, session-based authentication, book search, cart and checkout.
@@ -96,7 +96,7 @@ Role-based e-commerce app with separate **Seller/Admin** and **Customer** module
 **Generative AI Application**
 
 <div align="center">
-<a href="#readme"><img src="./Screenshot%202026-12-18%20112608.png" width="85%" alt="RAG screenshot" /></a>
+<a href="#readme"><img src="./Screenshot%202026-12-18%20112608.png" width="100%" alt="RAG screenshot" /></a>
 </div>
 
 Retrieval-Augmented Generation pipeline that chunks documents, creates embeddings, retrieves context from **FAISS**, and generates grounded answers with an LLM through a **Streamlit** UI.
@@ -121,7 +121,7 @@ Retrieval-Augmented Generation pipeline that chunks documents, creates embedding
 <a href="#readme"><img src="https://img.shields.io/badge/NASSCOM-FutureSkills%20Prime-0A66C2?style=for-the-badge" alt="NASSCOM FutureSkills Prime" /></a>
 <a href="#readme"><img src="https://img.shields.io/badge/Gold%20Category-97%25-FFD700?style=for-the-badge&logo=starship&logoColor=black" alt="Gold 97 percent" /></a>
 
-<a href="#readme"><img src="./Screenshot%202026-12-18%20114857.png" width="70%" alt="NASSCOM Certificate" /></a>
+<a href="#readme"><img src="./Screenshot%202026-12-18%20114857.png" width="100%" alt="NASSCOM Certificate" /></a>
 
 
 </div>
