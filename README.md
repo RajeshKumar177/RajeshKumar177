@@ -16,17 +16,18 @@
 ---
 
 ## 👨‍💻 About Me
+```java
+public class PilliRajesh {
+    String role       = "Java Full Stack Developer";
+    String education  = "B.Sc. (MSCS) - Pregnya Degree and PG College, 2026";
+    String focus      = "Java | DSA | Generative AI | RAG";
+    String lookingFor = "Entry-level Software Developer role";
 
-    public class PilliRajesh {
-        String role       = "Java Full Stack Developer";
-        String education  = "B.Sc. (MSCS) - Pregnya Degree and PG College, 2026";
-        String focus      = "Java | DSA | Generative AI | RAG";
-        String lookingFor = "Entry-level Software Developer role";
-
-        public String motto() {
-            return "Build reliable software. Keep learning. Ship it.";
-        }
+    public String motto() {
+        return "Build reliable software. Keep learning. Ship it.";
     }
+}
+```
 
 - 🔭 Building **database-driven web apps** with Java, Servlets, JSP and MySQL
 - 🤖 Exploring **Generative AI**, **RAG pipelines** and **vector databases**
