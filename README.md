@@ -120,6 +120,8 @@ Retrieval-Augmented Generation pipeline that chunks documents, creates embedding
 <a href="#readme"><img src="https://img.shields.io/badge/NASSCOM-FutureSkills%20Prime-0A66C2?style=for-the-badge" alt="NASSCOM FutureSkills Prime" /></a>
 <a href="#readme"><img src="https://img.shields.io/badge/Gold%20Category-97%25-FFD700?style=for-the-badge&logo=starship&logoColor=black" alt="Gold 97 percent" /></a>
 
+<a href="#readme"><img src="./Screenshot%202026-12-18%20114857.png" width="70%" alt="NASSCOM Certificate" /></a>
+
 
 </div>
 
