@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="#readme"><img src="https://komarev.com/ghpvc/?username=rajeshrocy177-star&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" /></a>
+
 <a href="#readme"><img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=for-the-badge&logo=target&logoColor=white" alt="Open to work" /></a>
 <a href="#readme"><img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" /></a>
 
