@@ -73,7 +73,7 @@
 **Java Full Stack Web Application**
 
 <div align="center">
-<a href="#readme"><img src="https://placehold.co/900x450/0d1117/00D9FF?text=Online+Book+Store+%0A+Project+Screenshot+Here" width="85%" alt="Online Book Store screenshot" /></a>
+<a href="#readme"><img src="./Screenshot%202026-12-18%20112404.png" width="85%" alt="Online Book Store screenshot" /></a>
 </div>
 
 Role-based e-commerce app with separate **Seller/Admin** and **Customer** modules, session-based authentication, book search, cart and checkout.
@@ -95,7 +95,7 @@ Role-based e-commerce app with separate **Seller/Admin** and **Customer** module
 **Generative AI Application**
 
 <div align="center">
-<a href="#readme"><img src="https://placehold.co/900x450/0d1117/8A2BE2?text=RAG+Document+Q%26A+%0A+Project+Screenshot+Here" width="85%" alt="RAG Document Q&A screenshot" /></a>
+<a href="#readme"><img src="./Screenshot%202026-12-18%20112608.png" width="85%" alt="RAG screenshot" /></a>
 </div>
 
 Retrieval-Augmented Generation pipeline that chunks documents, creates embeddings, retrieves context from **FAISS**, and generates grounded answers with an LLM through a **Streamlit** UI.
