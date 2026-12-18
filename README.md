@@ -1,102 +1,163 @@
-
+<!-- Banner -->
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:2E9DFF,100:8B3DFF&height=200&section=header&text=Pilli%20Rajesh&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Open%20to%20New%20Opportunities&descAlignY=60&descSize=20)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Pilli%20Rajesh&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Enthusiast&descSize=20&descAlignY=60" width="100%" alt="Pilli Rajesh banner" />
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9DFF&center=true&vCenter=true&width=600&lines=Clean+code%2C+solid+databases;AI+that+stays+grounded;Java+%7C+Spring+Boot+%7C+MySQL)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Rajesh+%F0%9F%91%8B;Java+Full+Stack+Developer+%E2%98%95;Building+RAG+%26+Generative+AI+apps+%F0%9F%A4%96;B.Sc.+(MSCS)+Graduate+%7C+Class+of+2026+%F0%9F%8E%93;Open+to+Entry-Level+Software+Developer+Roles+%F0%9F%9A%80" alt="Typing animation" />
+</a>
 
-<a href="#readme"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"></a>
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br/>
 
-📍 Hyderabad, India &nbsp;|&nbsp; 📞 +91 95053 36723
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RajeshKumar177)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajesh-kumar-10b39339a)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajeshrocy177@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=rajeshrocy177-star&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=for-the-badge&logo=target&logoColor=white" alt="Open to work" />
+<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 
 </div>
 
 ---
 
-![About](https://img.shields.io/badge/-About%20Me-8B3DFF?style=for-the-badge)
+## 👨‍💻 About Me
 
-I'm a **Java Full Stack Developer** focused on building clean, scalable web apps and grounded AI tools.
+```java
+public class PilliRajesh {
 
-- 🔭 Currently building **RAG AI apps and full stack projects**
-- 🎯 Goal: **Entry-level Software Developer / Java Full Stack role**
+    String role       = "Java Full Stack Developer";
+    String education  = "B.Sc. (MSCS) - Pregnya Degree and PG College, 2026";
+    String focus      = "Java | DSA | Generative AI | RAG";
+    String lookingFor = "Entry-level Software Developer role";
 
-![Education](https://img.shields.io/badge/-Education-2E9DFF?style=for-the-badge)
+    public String motto() {
+        return "Build reliable software. Keep learning. Ship it.";
+    }
+}
+```
 
-**B.Sc, Mathematics, Statistics and Computer Science (MSCS)**
-Passed out 2026 · CGPA 7.84
+- 🔭 Building **database-driven web apps** with Java, Servlets, JSP and MySQL
+- 🤖 Exploring **Generative AI**, **RAG pipelines** and **vector databases**
+- 🧠 Strengthening **Data Structures & Algorithms** and problem-solving
+- 🏅 **NASSCOM FutureSkills Prime** certified (Gold Category, **97%**)
+- 📫 Reach me at **rajeshrocy177@gmail.com**
 
-![Skills](https://img.shields.io/badge/-Skills-F59E0B?style=for-the-badge)
+---
 
-**Backend**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+## 🛠️ Tech Stack
 
-**Database**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<div align="center">
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Languages**
 
-**Tools**
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css" alt="Languages" />
 
-![Projects](https://img.shields.io/badge/-Featured%20Projects-10B981?style=for-the-badge)
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,eclipse" alt="Tools" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Servlets-JSP-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Servlets and JSP" />
+<img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" />
+<img src="https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="JDBC" />
+<img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
+
+**Generative AI**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-8A2BE2?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/Vector%20Embeddings-00B4D8?style=for-the-badge" alt="Vector Embeddings" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 📚 Online Book Store
+**Java Full Stack Web Application**
 
-Full e-commerce app with Seller/Admin and Customer modules, secured with session login. End-to-end CRUD, search, cart and checkout.
+Role-based e-commerce app with separate **Seller/Admin** and **Customer** modules, session-based authentication, book search, cart and checkout.
 
-- **500+** book records
-- **4** normalised tables
-- **100%** CRUD coverage
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/JSP-Servlets-007396?style=flat-square" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" />
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+🔗 [View Repository](https://github.com/rajeshrocy177-star/YOUR-BOOKSTORE-REPO-NAME)
+
+</td>
+    <td width="50%" valign="top">
 
 ### 🤖 RAG Document Q&A Assistant
+**Generative AI Application**
 
-Ask a question of a PDF and get a grounded answer. Chunking, embeddings, FAISS search and grounded answers.
+Retrieval-Augmented Generation pipeline that chunks documents, creates embeddings, retrieves context from **FAISS**, and generates grounded answers with an LLM through a **Streamlit** UI.
 
-- **50+** test queries
-- **<1s** retrieval
-- **RAG** grounded answers
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+🔗 [View Repository](https://github.com/rajeshrocy177-star/YOUR-RAG-REPO-NAME)
 
----
-
-![Let's Talk](https://img.shields.io/badge/-Let's%20Talk-8B3DFF?style=for-the-badge)
-
-Open to entry-level **Software Developer** and **Java Full Stack** roles.
-
-📧 **Email:** [rajeshrocy177@gmail.com](mailto:rajeshrocy177@gmail.com)
-💼 **LinkedIn:** [linkedin.com/in/rajesh-kumar-10b39339a](https://www.linkedin.com/in/rajesh-kumar-10b39339a)
+</td>
+  </tr>
+</table>
 
 ---
+
+## 🏅 Certification
 
 <div align="center">
 
-### ⭐ Star this repo if you like my work
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:8B3DFF,100:2E9DFF&height=90&section=footer)
+<img src="https://img.shields.io/badge/NASSCOM-FutureSkills%20Prime-0A66C2?style=for-the-badge" alt="NASSCOM FutureSkills Prime" />
+<img src="https://img.shields.io/badge/Gold%20Category-97%25-FFD700?style=for-the-badge&logo=starship&logoColor=black" alt="Gold 97 percent" />
+<img src="https://img.shields.io/badge/Integrated%20Java%20Full%20Stack-DSA%20%26%20Generative%20AI-success?style=for-the-badge" alt="Certification" />
 
 </div>
-```
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rajeshrocy177-star&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshrocy177-star&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=rajeshrocy177-star&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=rajeshrocy177-star&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshrocy177-star&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/rajesh-kumar-10b39839a">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:rajeshrocy177@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/rajeshrocy177-star">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer wave" />
+
+⭐ *Thanks for visiting my profile!*
+
+</div>
